@@ -6,6 +6,23 @@ body {
   margin: 0;
   padding: 0;
 }
+.back-home-link {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 10;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #f5f5dc;
+  color: #001f3f;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+.back-home-link:hover,
+.back-home-link:focus-visible {
+  background: #fff;
+}
 
 
 header {

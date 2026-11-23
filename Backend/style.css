@@ -9,6 +9,21 @@ a {
   color: inherit;
   text-decoration: none;
 }
+.back-home-link {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 1001;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #5a3511;
+  color: #fff;
+  font-weight: 600;
+}
+.back-home-link:hover,
+.back-home-link:focus-visible {
+  background: #7a4a20;
+}
 
 /* Section headings */
 h1 {

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restaurant Website</title>
+  <link rel="preload" href="images/tim-toomey-STqHLqMne3k-unsplash.jpg" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="res.css">
+</head>
+<body>
+  
+  <section class="hero">
+    <nav class="navbar container">
+      <div class="logo">Amoura</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+      <div class="auth-links">
+        <button type="button" class="login" data-auth-open="login">LOG IN</button>
+        <button type="button" class="signup" data-auth-open="signup">SIGN UP</button>
+      </div>
+      <div class="account-menu" hidden>
+        <button id="account-button" class="account-avatar" type="button" aria-label="Open account menu" aria-expanded="false" aria-controls="account-dropdown">
+          <span id="account-initials"></span>
+        </button>
+        <div id="account-dropdown" class="account-dropdown" hidden>
+          <p id="account-name" class="account-name"></p>
+          <button id="logout-button" class="account-logout" type="button">Log out</button>
+          <p id="logout-message" class="account-message" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+       </nav>
+    <div class="hero-content container">
+      <h4>Welcome to Our Restaurant</h4>
+      <h1>Discover the Flavors of <br>Our Cuisine</h1>
+      <a href="menu.html" class="btn">Explore the Menu</a>
+    </div>
+  </section>
+
+
+  <section id="about">
+    <div class="container">
+      <h2>About Our Cuisine</h2>
+      <p class="intro">Crafted with fresh ingredients and creative flair, we offer an exquisite dining experience. Experience a harmonious blend of flavors, expertly prepared to delight your palate.</p>
+      <div class="cards">
+        <div class="card">
+          <img src="images/chad-montano-MqT0asuoIcU-unsplash.jpg" alt="Signature Dishes" loading="lazy" decoding="async">
+          <h3>Signature Dishes</h3>
+          <p>Indulge in our mouthwatering specialties made with passion and tradition.</p>
+        </div>
+        <div class="card">
+          <img src="images/christine-isakzhanova-0IgN3TbE4rM-unsplash.jpg" alt="Delightful Salads" loading="lazy" decoding="async">
+          <h3>Delightful Salads</h3>
+          <p>Refresh your taste buds with our vibrant and nourishing salads.</p>
+        </div>
+        <div class="card">
+          <img src="images/derek-duran-Jz4QMhLvGgw-unsplash.jpg" alt="Hearty Meals" loading="lazy" decoding="async">
+          <h3>Hearty Meals</h3>
+          <p>Savor the comforting and satisfying flavors of our heartwarming dishes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="dining-ambiance">
+    <div class="ambiance-left">
+      <video autoplay muted loop playsinline preload="auto" controls>
+        <source src="images/istockphoto-1485808391-640_adpp_is.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+    <div class="ambiance-right container">
+      <h2>Dining Ambiance</h2>
+      <p>Immerse yourself in our inviting and warm atmosphere. From the moment you step through our doors, you'll be captivated by the elegant decor and cozy lighting.</p>
+      <p>Enjoy an unforgettable dining experience as you savor every bite.</p>
+      <a href="booking.html" class="btn">Book a Table</a>
+    </div>
+  </section>
+
+<div id="chatbot-icon">💬</div>
+
+<div id="chatbot-box">
+  <div id="chatbot-header">Amoura Assistant</div>
+  <div id="chatbot-messages"></div>
+  <div id="chatbot-input-area">
+    <input type="text" id="chatbot-input" placeholder="Type a message...">
+    <button id="chatbot-send">Send</button>
+  </div>
+</div>
+
+<div id="auth-modal" class="auth-modal" hidden>
+  <div class="auth-card" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <div class="auth-art">
+      <p class="auth-brand">Amoura</p>
+      <h2>Good food.<br>Good company.</h2>
+      <p>Your next favorite meal is just around the table.</p>
+    </div>
+    <div class="auth-content">
+      <button id="auth-close" class="auth-close" type="button" aria-label="Close">×</button>
+      <div class="auth-tabs" role="tablist" aria-label="Account options">
+        <button type="button" class="auth-tab" data-auth-tab="login" role="tab">Log in</button>
+        <button type="button" class="auth-tab" data-auth-tab="signup" role="tab">Sign up</button>
+      </div>
+      <h2 id="auth-title">Welcome back</h2>
+      <p class="auth-description">Enter your details to continue.</p>
+      <form id="login-form" class="auth-form">
+        <label for="login-email">Email</label>
+        <input id="login-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="login-password">Password</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Your password" required>
+        <button class="auth-submit" type="submit">Log in</button>
+      </form>
+      <form id="signup-form" class="auth-form" hidden>
+        <label for="signup-name">Your name</label>
+        <input id="signup-name" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+        <label for="signup-email">Email</label>
+        <input id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+        <label for="signup-password">Password</label>
+        <input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="8" maxlength="72" placeholder="At least 8 characters" required>
+        <button class="auth-submit" type="submit">Create account</button>
+      </form>
+      <p id="auth-message" class="auth-message" aria-live="polite"></p>
+      <p class="auth-note">Your account is protected with a secure sign-in session.</p>
+    </div>
+  </div>
+</div>
+
+<script src="chatbot.js"></script>
+<script src="auth.js"></script>
+
+</body>
+</html>

@@ -13,6 +13,6 @@ document.addEventListener("DOMContentLoaded", () => {
   `;
 
   document.getElementById("backBtn").addEventListener("click", () => {
-    window.location.href = "index.html";
+    window.location.href = "restaurant.html";
   });
 });
