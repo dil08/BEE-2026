@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amoura | Menu</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+
+<header>
+    <a class="back-home-link" href="restaurant.html">← Back to Home</a>
+    <h1>Our Menu</h1>
+</header>
+
+<div class="category-nav">
+    <button class="category-btn active-tab" data-category="all">All Items</button>
+    <button class="category-btn" data-category="italian">Italian</button>
+    <button class="category-btn" data-category="mediterranean">Mediterranean</button>
+    <button class="category-btn" data-category="chinese">Chinese</button>
+    <button class="category-btn" data-category="mexican">Mexican</button>
+    <button class="category-btn" data-category="thai">Thai</button>
+</div>
+
+<div class="menu-grid" id="menu-items-container">
+    
+    <h2 class="section-title" data-category-title="italian">Italian</h2>
+    <div class="menu-card" data-category="italian">
+        <img src="images/lasagna.jpg" alt="lasagna" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Lasagna<span class="price">₹550</span></h3>
+            <p>Layers of pasta, rich meat sauce, creamy béchamel, and melted cheese baked to perfection.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="italian">
+        <img src="images/bruchetta.jpg" alt="Bruschetta" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Bruschetta<span class="price">₹320</span></h3>
+            <p>Grilled bread topped with fresh tomatoes, garlic, basil, and olive oil.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="italian">
+        <img src="images/pizza.png" alt="Pizza Margherita" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Pizza Margherita<span class="price">₹480</span></h3>
+            <p>Classic Neapolitan pizza, topped with San Marzano tomatoes, mozzarella, basil, and olive oil.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="italian">
+        <img src="images/delicious-pasta-plate.jpg" alt="Spaghetti Carbonara" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Spaghetti Carbonara<span class="price">₹590</span></h3>
+            <p>Pasta with eggs, hard cheese, cured pork (guanciale), and black pepper.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+
+    <h2 class="section-title" data-category-title="mediterranean">Mediterranean</h2>
+    <div class="menu-card" data-category="mediterranean">
+        <img src="images/Falafel.jpg" alt="Falafel" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Falafel <span class="price">₹240</span></h3>
+            <p>Golden fried chickpea balls served with tahini sauce.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="mediterranean">
+        <img src="images/greek.jpg" alt="Greek Salad" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Greek Salad<span class="price">₹320</span></h3>
+            <p>Crisp cucumbers, tomatoes, olives, and feta tossed in olive oil.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="mediterranean">
+        <img src="images/various-kebab-with-rice-vegetables.jpg" alt="Chicken Souvlaki" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Chicken Souvlaki<span class="price">₹450</span></h3>
+            <p>Marinated chicken skewers, grilled and served with pita and tzatziki.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="mediterranean">
+        <img src="images/delicious-hummus-plate-high-angle.jpg" alt="Hummus Platter" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Hummus Platter<span class="price">₹290</span></h3>
+            <p>Smooth chickpea dip blended with tahini and lemon, served with warm pita bread.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+
+    <h2 class="section-title" data-category-title="chinese">Chinese</h2>
+    <div class="menu-card" data-category="chinese">
+        <img src="images/hakka.png" alt="Veg Hakka Noodles" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Veg Hakka Noodles <span class="price">₹180</span></h3>
+            <p>Stir-fried noodles with vegetables & soy sauce.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="chinese">
+        <img src="images/chick.png" alt="Chilli Chicken" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Chilli Chicken <span class="price">₹260</span></h3>
+            <p>Spicy chicken tossed with onions, capsicum & sauces.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="chinese">
+        <img src="images/friedrice.png" alt="Schezwan Fried Rice" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Schezwan Fried Rice<span class="price">₹220</span></h3>
+            <p>Spicy fried rice with diced vegetables and Schezwan sauce.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="chinese">
+        <img src="images/Veg Manchurian Dry.png" alt="Veg Manchurian Dry" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Veg Manchurian Dry<span class="price">₹240</span></h3>
+            <p>Deep-fried vegetable balls in a thick, savory, and tangy sauce.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+
+    <h2 class="section-title" data-category-title="mexican">Mexican</h2>
+    <div class="menu-card" data-category="mexican">
+        <img src="images/Burritos.jpg" alt="Burritos" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Burritos<span class="price">₹320</span></h3>
+            <p>Flour tortillas stuffed with rice, beans, and fillings.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="mexican">
+        <img src="images/tacos.jpg" alt="Tacos" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Tacos<span class="price">₹280</span></h3>
+            <p>Soft or crispy tortillas filled with meat, beans, and veggies.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="mexican">
+        <img src="images/Cheese Quesadillas.png" alt="Cheese Quesadillas" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Cheese Quesadillas<span class="price">₹360</span></h3>
+            <p>Folded flour tortillas filled with melted cheese, served with salsa and sour cream.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="mexican">
+        <img src="images/chickroll.png" alt="Chicken Enchiladas" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Chicken Enchiladas<span class="price">₹410</span></h3>
+            <p>Rolled corn tortillas filled with chicken and covered in chili sauce and cheese.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    
+
+    <h2 class="section-title" data-category-title="thai">Thai</h2>
+    <div class="menu-card" data-category="thai">
+        <img src="images/thaichicken.jpg" alt="Thai" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Thai Basil Chicken<span class="price">₹350</span></h3>
+            <p>Stir-fried chicken with basil and chili.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="thai">
+        <img src="images/padthai.jpg" alt="Pad Thai" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Pad Thai<span class="price">₹420</span></h3>
+            <p>Stir-fried rice noodles with egg, tofu, shrimp, and peanuts.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="thai">
+        <img src="images/greencurry.png" alt="Green Curry" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Thai Green Curry<span class="price">₹490</span></h3>
+            <p>A rich, aromatic curry with coconut milk, vegetables, and fragrant Thai herbs.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="thai">
+        <img src="images/soup.png" alt="Tom Yum Soup" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Tom Yum Soup<span class="price">₹310</span></h3>
+            <p>Spicy and sour clear soup, traditionally flavored with lemon grass, kaffir lime leaves, and galangal.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+    <div class="menu-card" data-category="thai">
+        <img src="images/stickymango.png" alt="Mango Sticky Rice" loading="lazy" decoding="async">
+        <div class="menu-info">
+            <h3>Mango Sticky Rice<span class="price">₹250</span></h3>
+            <p>Sweet sticky rice served with fresh sliced mango and coconut cream.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+<div id="cart-notification"></div>
+<button id="cart-toggle" class="cart-toggle" type="button" aria-expanded="false" aria-controls="cart-panel">
+    Cart <span id="cart-count">0</span>
+</button>
+<div id="cart-backdrop" class="cart-backdrop" hidden></div>
+<aside id="cart-panel" class="cart-panel" aria-hidden="true" aria-labelledby="cart-heading">
+    <div class="cart-header">
+        <h2 id="cart-heading">Your Cart</h2>
+        <button id="cart-close" class="cart-close" type="button" aria-label="Close cart">×</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+        <p>Total: <strong id="cart-total">₹0</strong></p>
+        <button id="cart-clear" class="cart-clear" type="button">Clear cart</button>
+        <button id="cart-order" class="cart-order" type="button" disabled>Order</button>
+    </div>
+</aside>
+
+<div class="testimonial">
+    "Delicious food, cozy ambiance, and quick service! A must-visit restaurant in town."
+    <span>- Happy Customer</span>
+</div>
+
+<h2 class="section-title">💬 Customer's Review</h2>
+<div class="reviews">
+    <div class="review-card">
+        <img src="images/dil.png" alt="Customer 1" loading="lazy" decoding="async">
+        <h3>Dil Sharma</h3>
+        <p class="stars">★★★★★</p>
+        <p>"Amazing variety and excellent taste. The staff is super friendly!"</p>
+    </div>
+
+    <div class="review-card">
+        <img src="images/aryan.jpg" alt="Customer 2" loading="lazy" decoding="async">
+        <h3>Aryan Sharma</h3>
+        <p class="stars">★★★★☆</p>
+        <p>"I love the cold coffee here, definitely the best in town."</p>
+    </div>
+
+    <div class="review-card">
+        <img src="images/sahib.png" alt="Customer 3" loading="lazy" decoding="async">
+        <h3>Sahibjeet Singh</h3>
+        <p class="stars">★★★★★</p>
+        <p>"Delicious food, cozy ambiance, and quick service! A must-visit restaurant."</p>
+    </div>
+
+    <div class="review-card">
+        <img src="images/devansh.jpg" alt="Customer 4" loading="lazy" decoding="async">
+        <p class="stars">★★★★★</p>
+        <p>"The biryani was absolutely delicious! I’ll definitely come again with friends."</p>
+    </div>
+</div>
+
+
+<nav class="bottom-navbar">
+    <ul>
+        <li><a href="restaurant.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="orders.html">Orders</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<footer>
+    © 2025 Amoura Restaurant. Crafted with <span>❤</span> and passion.
+</footer>
+
+<script src="menu.js"></script>
+<script src="cart.js"></script>
+
+</body>
+</html>
